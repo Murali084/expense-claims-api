@@ -1,0 +1,15 @@
+id  employee      category    amount      approval
+  --  ------------  ----------  ----------  --------------
+   1  Asha Raman    TRAVEL         4200.00  AUTO_APPROVE
+   2  Brian Cole    MEALS           850.50  AUTO_APPROVE
+   3  Chitra Devi   EQUIPMENT      5000.00  MANAGER_REVIEW
+   4  Dev Patel     TRAINING      10000.00  MANAGER_REVIEW
+   5  Elena Ruiz    TRAVEL        52000.00  FINANCE_REVIEW
+   6  Farid Khan    EQUIPMENT      4999.99  AUTO_APPROVE
+   7  (none)        MEALS          1200.00  INVALID
+   8  Gita Menon    TRAINING      50000.00  MANAGER_REVIEW
+  11  Jon Park      EQUIPMENT     75000.00  FINANCE_REVIEW
+  12  Kavya Nair    MEALS           300.00  AUTO_APPROVE
+  13  Liam Chen     TRAINING       9999.99  AUTO_APPROVE
+  14  Maya Iyer     TRAVEL        15000.00  MANAGER_REVIEW
+  15  Noah Fox      EQUIPMENT     12000.00  MANAGER_REVIEW
